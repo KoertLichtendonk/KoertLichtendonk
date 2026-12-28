@@ -9,8 +9,8 @@
 #### [Openplace](https://openplace.live/)
 > **Openplace** is a project inspired by Wplace, this community-driven project aims to create an open-source alternative where everyone can contribute to creating pixelarts on the world map. I wasn’t here from the beginning, but joined after most of the basics were implemented. Since then, I’ve been contributing to development and managing hosting and infrastructure to help keep the project running smoothly. Check out the open-source [repository](https://github.com/openplaceteam/openplace).
 
-#### [Filmpassie](https://filmpassie.nl/)
-> **Filmpassie** is an upcoming community-driven platform and marketplace designed for Dutch movie enthusiasts. Built with Laravel, Filmpassie aims to connect film lovers, provide a space for sharing reviews, and offer a marketplace for movie-related merchandise.
+#### [Algocratie](https://algocratie.net/)
+> **Algocratie** is a Dutch-language website that explores what AI would decide in politics. For votes in the Dutch House of Representatives, one AI argues for, another argues against, and a third decides, without being told how parliament voted. Visitors can cast their own vote and compare the outcomes. The site also tracks where Dutch parties stand on AI and publishes a weekly law proposal written by AI. Built with Laravel, Livewire and Claude.
 
 ## Statistics
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KoertLichtendonk&theme=transparent)
